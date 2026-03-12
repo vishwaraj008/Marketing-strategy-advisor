@@ -1,0 +1,36 @@
+# ==== Python / Backend ====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+.env
+
+# ==== Node / Frontend ====
+node_modules/
+frontend/dist/
+frontend/.env
+*.local
+
+# ==== IDE / Editor ====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==== Logs ====
+*.log
+npm-debug.log*
+
+# ==== Misc ====
+.cache/
+.temp/
